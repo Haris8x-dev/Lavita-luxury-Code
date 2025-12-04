@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap");
+
+@import "tailwindcss";
+
+
+:root {
+  --logo-color: #D4A76A;
+}
+
+@font-face {
+  font-family: "chetta";
+  src: url('/Fonts/chetta.otf');
+}
+
+.logo {
+  font-family: "chetta";
+  letter-spacing: 5px;
+}
+
+body {
+  background-color: black;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.scrollable-content {
+  overflow: auto;
+  /* Ensure the element is scrollable */
+  scroll-behavior: smooth;
+}
+
+/* Smooth scrolling for better animation experience */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: white;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B7355;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B5745;
+}
+
+.items {
+  font-family: "Science Gothic", sans-serif;
+}
